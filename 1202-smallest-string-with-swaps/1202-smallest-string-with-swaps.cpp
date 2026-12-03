@@ -1,43 +1,54 @@
 class Solution {
 public:
-    void dfs(int i, vector<vector<int>>& adj, vector<int>& vis, vector<int>& idx) {
-        vis[i] = 1;
-        idx.push_back(i);
-        for(auto x : adj[i]) {
-            if(!vis[x]) {
-                dfs(x, adj, vis, idx);
-            }
-        }
+    int find(vector<int>& par,int x){
+        if(par[x]==x) return x;
+        return par[x]=find(par,par[x]);
     }
+    void Union(int a,int b,vector<int> &par,vector<int> &sz){
+        a=find(par,a);
+        b=find(par,b);
+        if(a==b) return;
 
-    string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
-        int n = s.size();
-        vector<vector<int>> adj(n);
-        for(int i = 0; i < pairs.size(); i++) {
-            int u = pairs[i][0];
-            int v = pairs[i][1];
-
-            adj[u].push_back(v);
-            adj[v].push_back(u);
+        if(sz[a]<=sz[b]){
+            sz[b]+=sz[a];
+            par[a]=b;
         }
-        vector<int> vis(n, 0);
-        for(int i = 0; i < n; i++) {
-            if(!vis[i]) {
-                vector<int> idx;
-                dfs(i, adj, vis, idx);
+        else{
+            sz[a]+=sz[b];
+            par[b]=a;
+        }
 
-                string temp = "";
+    }
+    string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
+        int n=s.size();
+        vector<int> par(n);
+        for(int i=0;i<n;i++){
+            par[i]=i;
+        }
+        vector<int> sz(n,1);
+        for(int i=0;i<pairs.size();i++){
+            Union(pairs[i][0],pairs[i][1],par,sz);
+        }
 
-                for(auto x : idx) {
-                    temp += s[x];
+        vector<vector<int>> adj(n);
+        for(int i=0;i<n;i++){
+            adj[find(par,i)].push_back(i);
+        }
+
+        for(int i=0;i<n;i++){
+            if(adj[i].size()>0){
+                string temp="";
+                for(auto ele:adj[i]){
+                   temp+=s[ele];
                 }
-                sort(idx.begin(), idx.end());
-                sort(temp.begin(), temp.end());
-                for(int j = 0; j < idx.size(); j++) {
-                    s[idx[j]] = temp[j];
+                sort(temp.begin(),temp.end());
+                sort(adj[i].begin(),adj[i].end());
+                for(int j=0;j<temp.size();j++){
+                  s[adj[i][j]]=temp[j];
                 }
             }
         }
         return s;
+
     }
 };
