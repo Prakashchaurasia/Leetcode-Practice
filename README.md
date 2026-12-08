@@ -366,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0214-shortest-palindrome](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0214-shortest-palindrome) |
 | [0301-remove-invalid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0345-reverse-vowels-of-a-string) |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0217-contains-duplicate](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0389-find-the-difference) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -585,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0684-redundant-connection) |
@@ -1053,4 +1056,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
