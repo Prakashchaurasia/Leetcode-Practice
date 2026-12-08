@@ -28,19 +28,20 @@ public:
           }
         }
 
-        // int mn=*min_element(h.begin(),h.end());
+        int mn=*min_element(h.begin(),h.end());
 
-        ll mn=1e18;
-        int ans=-1;
+        // ll mn=1e18;
+        // int ans=-1;
 
         for(int i=0;i<n;i++){
-            if(h[i]<mn){
-                mn=h[i];
-                ans=i;
-            }
+            // if(h[i]<mn){
+            //     mn=h[i];
+            //     ans=i;
+            // }
+            if(h[i]==mn) return i;
         }
 
-        return ans;
+        return 0;
 
     }
 };
