@@ -366,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0115-distinct-subsequences) |
+| [0126-word-ladder-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0214-shortest-palindrome](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0214-shortest-palindrome) |
 | [0301-remove-invalid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0301-remove-invalid-parentheses) |
@@ -482,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0126-word-ladder-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0217-contains-duplicate](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0389-find-the-difference) |
@@ -587,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0547-number-of-provinces) |
@@ -780,6 +783,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0078-subsets) |
+| [0126-word-ladder-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0126-word-ladder-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0797-all-paths-from-source-to-target) |
@@ -1059,5 +1063,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
