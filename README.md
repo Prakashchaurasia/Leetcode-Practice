@@ -406,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2262-total-appeal-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2288-apply-discount-to-prices) |
 | [2301-match-substring-after-replacement](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2409-count-days-spent-together](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2409-count-days-spent-together) |
