@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0070-climbing-stairs) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0115-distinct-subsequences) |
@@ -848,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0059-spiral-matrix-ii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
