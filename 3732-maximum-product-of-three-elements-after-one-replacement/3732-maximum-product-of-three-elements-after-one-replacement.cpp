@@ -7,9 +7,9 @@ public:
         }
         sort(nums.begin(),nums.end());
         long long ans=1;
-        ans=1LL*(ans*nums[n-1]);
-        ans=1LL*(ans*nums[n-2]);
-        ans=1LL * (ans*100000);
+        ans=1LL*(ans*nums[n-1]*nums[n-2]*100000);
+        // ans=1LL*(ans*nums[n-2]);
+        // ans=1LL * (ans*100000);
         return ans;
 
     }
