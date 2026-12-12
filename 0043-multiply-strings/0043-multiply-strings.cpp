@@ -52,9 +52,8 @@ public:
            ans=char((sum%10)+'0')+ans;
            carry=sum/10;
         }
-        while(carry>0){
-            ans=char((carry%10)+'0')+ans;
-            carry/=10;
+        if(carry>0){
+            ans=to_string(carry)+ans;
         }
 
         return ans;
