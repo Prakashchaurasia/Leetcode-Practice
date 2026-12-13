@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2381-shifting-letters-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2381-shifting-letters-ii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
@@ -420,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2288-apply-discount-to-prices](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2288-apply-discount-to-prices) |
 | [2301-match-substring-after-replacement](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2381-shifting-letters-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2381-shifting-letters-ii) |
 | [2409-count-days-spent-together](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2785-sort-vowels-in-a-string](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2785-sort-vowels-in-a-string) |
@@ -748,6 +750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/1991-find-the-middle-index-in-array) |
 | [2256-minimum-average-difference](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2270-number-of-ways-to-split-array) |
+| [2381-shifting-letters-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2381-shifting-letters-ii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/3432-count-partitions-with-even-sum-difference) |
