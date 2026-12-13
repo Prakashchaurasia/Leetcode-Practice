@@ -8,7 +8,7 @@ public:
             suff[i]=(suff[i+1]+shifts[i])%26;
         }
         for(int i=0;i<n;i++){
-            s[i]='a' + (((s[i]-'a')+(suff[i]%26))%26);
+            s[i]='a' + (((s[i]-'a')+(suff[i]))%26);
         }
         return s;
     }
