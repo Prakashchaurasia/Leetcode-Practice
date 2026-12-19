@@ -6,8 +6,8 @@ public:
         string h="";
         for(int i=0;i<words.size();i++){
           h+=words[i];
-          if(h.size()>s.size()) return false;
           if(h==s) return true;
+          if(h.size()>n) return false;
         }
         return false;
     }
