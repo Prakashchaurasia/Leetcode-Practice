@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/1140-stone-game-ii) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0078-subsets) |
 | [0260-single-number-iii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0980-unique-paths-iii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0980-unique-paths-iii) |
 | [1386-cinema-seat-allocation](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -572,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0785-is-graph-bipartite) |
@@ -645,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/Prakashchaurasia/Leetcode-Practice/tree/master/0785-is-graph-bipartite) |
